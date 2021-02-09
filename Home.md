@@ -5,20 +5,28 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 
 
 ## Installation
-- [Installation](Installation)
+- [Installation](Installation.md)
 
 ## Configuration
-- [Plugin Configuration](Plugin-Configuration)
-- [Webhooks](Webhooks)
+- [Plugin Configuration](Plugin-configuration.md)
+- [Webhooks](Webhooks.md)
 
 ## Payment Methods
-- [Credit Card](Credit-Card)
-- [Klarna Pay Later](Klarna-Pay-Later)
-- [Klarna Slice it](Klarna-Slice-It)
-- [PayPal](Paypal)
-- [SOFORT Banking](Sofort)
-- [Giropay](Giropay)
-- [EPS](Eps)
-- [Apple Pay](Apple-Pay)
-- [Apple Pay Direct](Apple-Pay-Direct)
-- [EPS](EPS)
+- [Apple Pay](Apple-Pay.md)
+- [Bancontact](Bancontact.md)
+- [Bank Transfer](Bank-Transfer.md)
+- [Belfius Pay](Belfius.md)
+- [Credit Card](Credit-Card.md)
+- [EPS](Eps.md)
+- [Giftcard](Giftcard.md)
+- [Giropay](Giropay.md)
+- [iDeal](iDeal.md)
+- [KBC/CBC Payment](KBC.md)
+- [Klarna Pay Later](Klarna-Pay-Later.md)
+- [Klarna Slice it](Klarna-Slice-It.md)
+- [MyBank](MyBank.md)
+- [PayPal](Paypal.md)
+- [paysafecard](paysafecard.md)
+- [Przelewy24](Przelewy24.md)
+- [SOFORT Banking](Sofort.md)
+
