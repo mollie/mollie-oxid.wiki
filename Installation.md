@@ -56,7 +56,11 @@ There's no guarantee or warranty for pre-releases or selfmade versions from comm
    vendor/bin/oe-console oe:module:install-configuration source/modules/mollie/molliepayment/
    vendor/bin/oe-console oe:module:apply-configuration
    ```
-   You should then receive the message *Module configuration has been installed* after the first command.\
+   You should then receive the message 
+   >Module configuration has been installed
+   
+   after the first command.
+   
    The second command lists all modules available in the shop including the message, that the configuration is applied.
    >Applying modules configuration for the shop with id 1:\
     Applying configuration for module with id molliepayment

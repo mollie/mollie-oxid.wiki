@@ -30,3 +30,7 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [Przelewy24](Przelewy24.md)
 - [SOFORT Banking](Sofort.md)
 
+## Others
+- [Refunds](Refunds.md)
+- [Second Chance E-Mail (manual)](SecondChanceEmail.md)
+
