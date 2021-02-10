@@ -3,34 +3,34 @@
 Mollie Plugin
 =====================
 
-[**HOME**](Home.md)
+[**HOME**](Home)
 
 ## Installation
-- [Installation](Installation.md)
+- [Installation](Installation)
 
 ## Configuration
-- [Plugin Configuration](Plugin-configuration.md)
-- [Webhooks](Webhooks.md)
+- [Plugin Configuration](Plugin-configuration)
+- [Webhooks](Webhooks)
 
 ## Payment Methods
-- [Apple Pay](Apple-Pay.md)
-- [Bancontact](Bancontact.md)
-- [Bank Transfer](Bank-Transfer.md)
-- [Belfius Pay](Belfius.md)
-- [Credit Card](Credit-Card.md)
-- [EPS](Eps.md)
-- [Giftcard](Giftcard.md)
-- [Giropay](Giropay.md)
-- [iDeal](iDeal.md)
-- [KBC/CBC Payment](KBC.md)
-- [Klarna Pay Later](Klarna-Pay-Later.md)
-- [Klarna Slice it](Klarna-Slice-It.md)
-- [MyBank](MyBank.md)
-- [PayPal](Paypal.md)
-- [paysafecard](paysafecard.md)
-- [Przelewy24](Przelewy24.md)
-- [SOFORT Banking](Sofort.md)
+- [Apple Pay](Apple-Pay)
+- [Bancontact](Bancontact)
+- [Bank Transfer](Bank-Transfer)
+- [Belfius Pay](Belfius)
+- [Credit Card](Credit-Card)
+- [EPS](Eps)
+- [Giftcard](Giftcard)
+- [Giropay](Giropay)
+- [iDeal](iDeal)
+- [KBC/CBC Payment](KBC)
+- [Klarna Pay Later](Klarna-Pay-Later)
+- [Klarna Slice it](Klarna-Slice-It)
+- [MyBank](MyBank)
+- [PayPal](Paypal)
+- [paysafecard](paysafecard)
+- [Przelewy24](Przelewy24)
+- [SOFORT Banking](Sofort)
 
 ## Others
-- [Refunds](Refunds.md)
+- [Refunds](Refunds)
 - [Second Chance E-Mail (manual)](SecondChanceEmail)
