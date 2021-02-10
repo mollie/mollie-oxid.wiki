@@ -22,7 +22,8 @@ You have the possibility to add a refund notice to the refund. This message will
 
 ### Partial Refund
 When using the Payment-API, refunds can be issued for any amount, as long as it doesn't exceed the total amount of the order.\
-You can refund an amount per order item, or an amount for the whole order.\
+You can refund an amount per order item, or an amount for the whole order.
+
 [<img src="https://raw.githubusercontent.com/wiki/mollie/mollie-oxid/img/210210_mollie_partial_refund_paymentapi.png">]()
 
 How much you already refunded and how much you are still able to refund, is shown at the bottem of the partial refund section.\
@@ -55,5 +56,6 @@ When using the Order API, refunds can only be issued based on the items and quan
 - Enter the quantity you want to refund (if article was ordered more than once).
 - Click the **Execute refund**-Button.
 
-You have the possibility to add a refund notice to the refund. This message will appear in the Mollie dashboard.\
+You have the possibility to add a refund notice to the refund. This message will appear in the Mollie dashboard.
+
 [<img src="https://raw.githubusercontent.com/wiki/mollie/mollie-oxid/img/210210_mollie_partial_refund_orderapi.png">]()

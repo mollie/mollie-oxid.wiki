@@ -74,7 +74,7 @@ The plugin will create OXID payment methods that can be used like any other paym
 
 To add these methods, just activate the module in then OXID Backend.
 
-Please see our section on [plugin configuration](Plugin-Configuration.md) to get more out of the plugin
+Please see our section on [plugin configuration](Plugin-Configuration) to get more out of the plugin
 and adjust it to fit your business.
 
 
