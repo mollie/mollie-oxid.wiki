@@ -1,4 +1,4 @@
-##### What are webhooks?
+### What are webhooks?
 Webhooks are used to connect different systems. 
 They provide a way of how they can talk with each other.
 
