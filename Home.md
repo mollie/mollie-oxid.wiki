@@ -31,6 +31,6 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [SOFORT Banking](Sofort)
 
 ## Others
-- [Refunds](Refunds.md)
+- [Refunds](Refunds)
 - [Second Chance E-Mail (manual)](SecondChanceEmail)
 
