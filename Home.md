@@ -32,5 +32,5 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 
 ## Others
 - [Refunds](Refunds.md)
-- [Second Chance E-Mail (manual)](SecondChanceEmail.md)
+- [Second Chance E-Mail (manual)](SecondChanceEmail)
 

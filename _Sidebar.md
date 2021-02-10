@@ -33,4 +33,4 @@ Mollie Plugin
 
 ## Others
 - [Refunds](Refunds.md)
-- [Second Chance E-Mail (manual)](SecondChanceEmail.md)
+- [Second Chance E-Mail (manual)](SecondChanceEmail)
