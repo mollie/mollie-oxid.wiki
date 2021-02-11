@@ -7,18 +7,18 @@ Mollie is the perfect partner for recieving iDEAL payments and it is not surpris
 ## Configuration
 With Mollie you can integrate iDeal quickly and start processing payments right away.
 
-iDeal is integrated like every other payment method in OXID.
+iDEAL is integrated like every other payment method in OXID.
 So you can set anything you would also configure for other payments.
 
-So start with iDeal by activating the payment method in OXID.
+So start with iDEAL by activating the payment method in OXID.
 
 ### Issuer List Style
-Within the configuration of the payment method **iDeal** you can choose if the banks the customer can choose from are listed in the
+Within the configuration of the payment method **iDEAL** you can choose if the banks the customer can choose from are listed in the
 checkout as a drop down, as a list or not at all.
 
 ### QR-Code
 If you set the option "Add QR-Code option in Issuer List" to yes, then the option to show a QR-Code is added to the issuer list.
-Choosing this options will display a QR-Code after the redirection to Mollies iDeal page. The customer can then scan the QR-Code with
+Choosing this options will display a QR-Code after the redirection to Mollies iDEAL page. The customer can then scan the QR-Code with
 his mobile and finish the transaction there. 
 
 ### API Methods
