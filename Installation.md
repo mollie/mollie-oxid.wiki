@@ -36,13 +36,13 @@ There's no guarantee or warranty for pre-releases or selfmade versions from comm
 2. Create the folder "mollie" in the "source/modules" folder of the Oxid 6 installation.
 3. Create the folder "molliepayment" in the new "source/modules/mollie" folder of the Oxid 6 installation.
 4. Copy the content of the downloaded version in the newly created "molliepayment" folder.
-5.In the composer.json file in the base folder of the shop add the autoload configuration or extend if already existing:
-   ```
+5. In the composer.json file in the base folder of the shop add the autoload configuration or extend if already existing:
+   ```YAML
    "autoload": {
-   "psr-4": {
-   "Mollie\\Payment\\": "./source/modules/mollie/molliepayment"
-   },
-   "files": ["./source/modules/mollie/molliepayment/lib/mollie-api-php/vendor/autoload.php"]
+     "psr-4": {
+       "Mollie\\Payment\\": "./source/modules/mollie/molliepayment"
+     },
+     "files": ["./source/modules/mollie/molliepayment/lib/mollie-api-php/vendor/autoload.php"]
    },
    ```
 6. Connect to the webserver with a console, navigate to the shop base folder and execute the following command to regenerate the autoloader files:

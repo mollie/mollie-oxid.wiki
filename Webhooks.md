@@ -2,11 +2,8 @@
 Webhooks are used to connect different systems. 
 They provide a way of how they can talk with each other.
 
-So whenever there is an update for an order, Mollie will fire a webhook
-and notify OXID about any updates, such as a payment status.
-
-This means, that OXID will need to provide a webhook endpoint for these notifications.
-And that is done by the Mollie plugin.
+Whenever there is an update for an order, Mollie will call the webhook provided by the Mollie Plugin and notify your 
+OXID shop about any updates, such as a payment status.
 
 It's not necessary to configure anything to receive notifications.
 
