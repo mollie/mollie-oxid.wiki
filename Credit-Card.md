@@ -1,17 +1,16 @@
-**Credit card** is probably one of the easiest and most common used payment method.
+**Credit Card** is probably one of the easiest and most common used payment method.
 Using this payment method doesn't require lots of configuration.
 
 Still it's possible to use it in 2 different ways, which can be configured within the payment method in OXID.
 
 - [Input on external Mollie website](#Input-on-external-Mollie-website)
 - [Input in shop checkout with iframe form](#Input-in-shop-checkout-with-iframe-form)
-- [API Methods](#API-Methods)
 
 ### Input on external Mollie website
 
 If you have this option enabled, Mollie will automatically redirect the user to the external Mollie payment page, where he will enter the credit card data.
 
-The shop does not know anything about the data.
+The shop server does not get in contact with any credit card data.
 
 Use this as a simple plug and play solution to provide credit card payments.
 
@@ -24,7 +23,7 @@ If you don't want to redirect your customer to an external page to enter the cre
 Just enable the "Input in shop checkout with iframe form" option within the payment method.
 
 The credit card data are now required to be entered during the checkout.\
-The shop doesn't save any card details and therefor is PSR-2 compliant.
+The shop server does not get in contact with any credit card data and therefor is PSR-2 compliant.
 
 If everything succeeds, the Mollie plugin will automatically use the entered credit card when the customer places his order.
 

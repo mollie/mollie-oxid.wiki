@@ -1,13 +1,13 @@
-**Bankt transfers** received in the SEPA zone via Mollie. This allows you to receive payments from both individuals and 
+**Bankt Transfers** received in the SEPA zone via Mollie. This allows you to receive payments from both individuals and 
 business customers in more than 35 European countries.
 
 ## Configuration
-With Mollie you can integrate Banktransfer quickly and start processing payments right away.
+With Mollie you can integrate Bank Transfer quickly and start processing payments right away.
 
-Banktranser is integrated like every other payment method in OXID.
+Bank Transfer is integrated like every other payment method in OXID.
 So you can set anything you would also configure for other payments.
 
-So start with Bank transfers by activating the payment method in OXID.
+So start with Bank Transfers by activating the payment method in OXID.
 
 ### API Methods
 With this payment method you can choose which Mollie API you want to use:

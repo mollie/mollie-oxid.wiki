@@ -10,7 +10,7 @@ Klarna is a flexible payment solution, which allows your customers various, flex
 
 With Mollie you can integrate Klarna: Slice it quickly and start processing payments right away.
 
-Klarna Pay Later is integrated like every other payment method in OXID.
+Klarna Pay Slice it is integrated like every other payment method in OXID.
 So you can set anything you would also configure for other payments.
 
 So start by activating the payment method in OXID.
