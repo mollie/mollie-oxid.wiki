@@ -20,7 +20,7 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [EPS](EPS)
 - [Giftcard](Giftcard)
 - [Giropay](Giropay)
-- [iDeal](iDEAL)
+- [iDEAL](iDEAL)
 - [KBC/CBC Payment](KBC-CBC)
 - [Klarna Pay Later](Klarna-Pay-Later)
 - [Klarna Slice it](Klarna-Slice-It)
