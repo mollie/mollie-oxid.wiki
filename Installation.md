@@ -47,7 +47,7 @@ There's no guarantee or warranty for pre-releases or selfmade versions from comm
    ```
 6. Connect to the webserver with a console, navigate to the shop base folder and execute the following command to regenerate the autoloader files:
    ```
-   vendor/bin/composer dump-autoload
+   composer dump-autoload
    ```
 7. In OXID versions from 6.2 on (older versions can skip this step) you must now import the module configuration. To do this, 
    log in via SSH to the server on which the shop installation is located and navigate to the directory in which the source 
