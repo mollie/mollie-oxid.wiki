@@ -41,6 +41,17 @@ For those periodic tasks to work you have to configure a cronjob on the webserve
 The cronjob script can be found here:
 > {{PATH TO YOUR SHOP}}/source/modules/mollie/molliepayment/cron.php
 
+
+### ApplePay
+
+Here you have the option to select where the Apple Pay button should be displayed.
+- Shopping cart
+- Product detail page
+
+In addition, Apple Pay is of course available on the payment selection page.
+
+Please also note the information on the [Apple Pay detail page](Apple-Pay).
+
 #### Currentyl available sub-jobs
 The sub-jobs can be activated individually.\
 The Mollie module has the following sub-jobs currently:
