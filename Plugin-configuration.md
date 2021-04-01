@@ -52,7 +52,7 @@ For those periodic tasks to work you have to configure a cronjob on the webserve
 The cronjob script can be found here:
 > {{PATH TO YOUR SHOP}}/source/modules/mollie/molliepayment/cron.php
 
-In a Enterprise Edition scenario you can also add a shop-id as a parameter to the cron.php call to only execute the cronjobs for the given shop-id like this for shop-id 3:
+In an Enterprise Edition scenario you can also add a shop-id as a parameter to the cron.php call to only execute the cronjobs for the given shop-id like this for shop-id 3:
 > php {{PATH TO YOUR SHOP}}/source/modules/mollie/molliepayment/cron.php 3
 
 #### Currentyl available sub-jobs
