@@ -34,14 +34,6 @@ Here you can assign the desired OXID order folders to the "Pending", "Processing
 | Cancelled | Set the order status for cancelled orders |
 
 
-### Cronjobs
-
-The Mollie module includes a cronjob script which is able to execute certain tasks of the Mollie module periodically.\
-For those periodic tasks to work you have to configure a cronjob on the webserver of your OXID eShop.
-The cronjob script can be found here:
-> {{PATH TO YOUR SHOP}}/source/modules/mollie/molliepayment/cron.php
-
-
 ### ApplePay
 
 Here you have the option to select where the Apple Pay button should be displayed.
@@ -51,6 +43,17 @@ Here you have the option to select where the Apple Pay button should be displaye
 In addition, Apple Pay is of course available on the payment selection page.
 
 Please also note the information on the [Apple Pay detail page](Apple-Pay).
+
+
+### Cronjobs
+
+The Mollie module includes a cronjob script which is able to execute certain tasks of the Mollie module periodically.\
+For those periodic tasks to work you have to configure a cronjob on the webserver of your OXID eShop.
+The cronjob script can be found here:
+> {{PATH TO YOUR SHOP}}/source/modules/mollie/molliepayment/cron.php
+
+In a Enterprise Edition scenario you can also add a shop-id as a parameter to the cron.php call to only execute the cronjobs for the given shop-id like this for shop-id 3:
+> php {{PATH TO YOUR SHOP}}/source/modules/mollie/molliepayment/cron.php 3
 
 #### Currentyl available sub-jobs
 The sub-jobs can be activated individually.\
