@@ -34,3 +34,5 @@ Mollie Plugin
 ## Others
 - [Refunds](Refunds)
 - [Second Chance E-Mail (manual)](SecondChanceEmail)
+- [Support Form](Supporform)
+- [Version Message](Versioncontrol)
