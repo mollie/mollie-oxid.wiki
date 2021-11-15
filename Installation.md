@@ -40,9 +40,9 @@ There's no guarantee or warranty for pre-releases or selfmade versions from comm
    ```YAML
    "autoload": {
      "psr-4": {
-       "Mollie\\Payment\\": "./source/modules/mollie/molliepayment"
-     },
-     "files": ["./source/modules/mollie/molliepayment/lib/mollie-api-php/vendor/autoload.php"]
+       "Mollie\\Payment\\": "./source/modules/mollie/molliepayment",
+       "Mollie\\Api\\": "./source/modules/mollie/molliepayment/lib/mollie-api-php/src/"
+     }
    },
    ```
 6. Connect to the webserver with a console, navigate to the shop base folder and execute the following command to regenerate the autoloader files:
