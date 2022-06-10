@@ -6,6 +6,8 @@ Still it's possible to use it in 2 different ways, which can be configured withi
 - [Input on external Mollie website](#Input-on-external-Mollie-website)
 - [Input in shop checkout with iframe form](#Input-in-shop-checkout-with-iframe-form)
 
+The recommended method is "Input in shop checkout with iframe form".
+
 ### Input on external Mollie website
 
 If you have this option enabled, Mollie will automatically redirect the user to the external Mollie payment page, where he will enter the credit card data.
