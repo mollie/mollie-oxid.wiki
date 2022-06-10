@@ -68,5 +68,11 @@ The Mollie module has the following sub-jobs currently:
 
 More sub-jobs will be added in the future.
 
+#### Calling the cronjob script via URL
+When calling the cronjob via URL you have to configure a secure key of your own choice in the Mollie cronjob configuration.\
+You have to add this secure key as the GET parameter "secureKey" to the URL call like this:  
+_https://YOUR-SHOP-URL-HERE/modules/mollie/molliepayment/cron.php?secureKey=YOUR-SECURE-KEY_  
+This prevents unauthorized execution of the cronjob script by others.
+
 ### Alternative payment logos
 Here you can upload your own logos for the individual payment methods. These will then be displayed in the checkout instead of the standard logos.
