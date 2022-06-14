@@ -22,6 +22,7 @@ Mollie Plugin
 - [Giftcard](Giftcard)
 - [Giropay](Giropay)
 - [iDeal](iDEAL)
+- [in3](in3)
 - [KBC/CBC Payment](KBC-CBC)
 - [Klarna Pay Later](Klarna-Pay-Later)
 - [Klarna Slice it](Klarna-Slice-It)

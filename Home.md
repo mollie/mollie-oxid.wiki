@@ -21,6 +21,7 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [Giftcard](Giftcard)
 - [Giropay](Giropay)
 - [iDEAL](iDEAL)
+- [in3](in3)
 - [KBC/CBC Payment](KBC-CBC)
 - [Klarna Pay Later](Klarna-Pay-Later)
 - [Klarna Slice it](Klarna-Slice-It)
