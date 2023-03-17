@@ -17,6 +17,7 @@ Mollie Plugin
 - [Bancontact](Bancontact)
 - [Bank Transfer](Bank-Transfer)
 - [Belfius Pay](Belfius)
+- [Billie](Billie)
 - [Credit Card](Credit-Card)
 - [EPS](EPS)
 - [Giftcard](Giftcard)

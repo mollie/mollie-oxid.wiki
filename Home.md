@@ -16,6 +16,7 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [Bancontact](Bancontact)
 - [Bank Transfer](Bank-Transfer)
 - [Belfius Pay](Belfius)
+- [Billie](Billie)
 - [Credit Card](Credit-Card)
 - [EPS](EPS)
 - [Giftcard](Giftcard)
