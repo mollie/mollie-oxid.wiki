@@ -36,5 +36,6 @@ Mollie Plugin
 ## Others
 - [Refunds](Refunds)
 - [Second Chance E-Mail (manual)](SecondChanceEmail)
+- [Split Authorisation and Capture (Merchant Capture)](Split-Authorisation-and-Capture-(Merchant-Capture))
 - [Support Form](Supporform)
 - [Version Message](Versioncontrol)

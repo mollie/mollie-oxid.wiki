@@ -35,6 +35,7 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 ## Others
 - [Refunds](Refunds)
 - [Second Chance E-Mail (manual)](SecondChanceEmail)
+- [Split Authorisation and Capture (Merchant Capture)](Split-Authorisation-and-Capture-(Merchant-Capture))
 - [Support Form](Supportform)
 - [Version Message](Versioncontrol)
 
