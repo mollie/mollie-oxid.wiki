@@ -11,6 +11,7 @@ will no longer be able to capture the funds when a payment expires.
 - At the moment, Split Authorization and Capture (Merchant Capture) needs to be activated in your Mollie account. Please contact Mollie Support <support@mollie.com> for activation.
 - You can only create one capture per payment.
 - If you capture less than the authorised amount, the remaining amount will be released.
+- The default capture mode is **Automatically capture credit card amounts**. You need to change the capture mode manually, if you want to use the Split Authorisation and Capture Feature
 
 ### What payment methods support Split Authorisation and Capture (Merchant Capture)?
 At the moment, Split Authorization and Capture (Merchant Capture) is only supported by [Credit Card](Credit-Card) with Payment API.
