@@ -17,6 +17,7 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [Bank Transfer](Bank-Transfer)
 - [Belfius Pay](Belfius)
 - [Billie](Billie)
+- [BLIK](Blik)
 - [Credit Card](Credit-Card)
 - [EPS](EPS)
 - [Giftcard](Giftcard)
@@ -31,6 +32,7 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [paysafecard](paysafecard)
 - [Przelewy24](Przelewy24)
 - [SOFORT Banking](SOFORT-Banking)
+- [TWINT](Twint)
 
 ## Others
 - [Refunds](Refunds)

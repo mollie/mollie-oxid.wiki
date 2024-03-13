@@ -18,6 +18,7 @@ Mollie Plugin
 - [Bank Transfer](Bank-Transfer)
 - [Belfius Pay](Belfius)
 - [Billie](Billie)
+- [BLIK](Blik)
 - [Credit Card](Credit-Card)
 - [EPS](EPS)
 - [Giftcard](Giftcard)
@@ -32,6 +33,7 @@ Mollie Plugin
 - [paysafecard](paysafecard)
 - [Przelewy24](Przelewy24)
 - [SOFORT Banking](SOFORT-Banking)
+- [TWINT](Twint)
 
 ## Others
 - [Refunds](Refunds)
