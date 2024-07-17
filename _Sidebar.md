@@ -41,3 +41,4 @@ Mollie Plugin
 - [Split Authorisation and Capture (Merchant Capture)](Split-Authorisation-and-Capture-(Merchant-Capture))
 - [Support Form](Supporform)
 - [Version Message](Versioncontrol)
+- [API-Logs](Apilogs)

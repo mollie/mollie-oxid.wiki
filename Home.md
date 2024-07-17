@@ -40,4 +40,5 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [Split Authorisation and Capture (Merchant Capture)](Split-Authorisation-and-Capture-(Merchant-Capture))
 - [Support Form](Supportform)
 - [Version Message](Versioncontrol)
+- [API-Logs](Apilogs)
 
