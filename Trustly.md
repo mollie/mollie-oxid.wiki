@@ -6,9 +6,7 @@ With Mollie you can integrate Trustly quickly and start processing payments righ
 Trustly is integrated like every other payment method in OXID.
 So you can set anything you would also configure for other payments.
 
-So start with TWINT by activating the payment method in OXID.
-
-TWINT is only available for the Swiss franc currency (ISO CODE CHF).
+So start with Trustly  by activating the payment method in OXID.
 
 ### API Methods
 With this payment method you can choose which Mollie API you want to use:
