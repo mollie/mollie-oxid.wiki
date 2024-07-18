@@ -32,6 +32,7 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [paysafecard](paysafecard)
 - [Przelewy24](Przelewy24)
 - [SOFORT Banking](SOFORT-Banking)
+- [Trustly](Trustly)
 - [TWINT](Twint)
 
 ## Others

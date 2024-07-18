@@ -33,6 +33,7 @@ Mollie Plugin
 - [paysafecard](paysafecard)
 - [Przelewy24](Przelewy24)
 - [SOFORT Banking](SOFORT-Banking)
+- [Trustly](Trustly)
 - [TWINT](Twint)
 
 ## Others
