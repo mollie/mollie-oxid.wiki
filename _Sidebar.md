@@ -14,6 +14,7 @@ Mollie Plugin
 
 ## Payment Methods
 - [Apple Pay](Apple-Pay)
+- [BANCOMAT Pay](Bancomat)
 - [Bancontact](Bancontact)
 - [Bank Transfer](Bank-Transfer)
 - [Belfius Pay](Belfius)
@@ -32,6 +33,7 @@ Mollie Plugin
 - [PayPal](PayPal)
 - [paysafecard](paysafecard)
 - [Przelewy24](Przelewy24)
+- [Riverty](Riverty)
 - [SOFORT Banking](SOFORT-Banking)
 - [Trustly](Trustly)
 - [TWINT](Twint)
