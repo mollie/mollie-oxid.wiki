@@ -36,6 +36,8 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [SOFORT Banking](SOFORT-Banking)
 - [Trustly](Trustly)
 - [TWINT](Twint)
+- [Satispay](Satispay)
+- [Swish](Swish)
 
 ## Others
 - [Refunds](Refunds)
