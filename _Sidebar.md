@@ -37,6 +37,8 @@ Mollie Plugin
 - [SOFORT Banking](SOFORT-Banking)
 - [Trustly](Trustly)
 - [TWINT](Twint)
+- [Satispay](Satispay)
+- [Swish](Swish)
 
 ## Others
 - [Refunds](Refunds)
