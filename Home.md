@@ -38,6 +38,7 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [TWINT](Twint)
 - [Satispay](Satispay)
 - [Swish](Swish)
+- [Wero](Wero)
 
 ## Others
 - [Refunds](Refunds)
