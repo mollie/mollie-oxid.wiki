@@ -39,6 +39,7 @@ Mollie Plugin
 - [TWINT](Twint)
 - [Satispay](Satispay)
 - [Swish](Swish)
+- [Wero](Wero)
 
 ## Others
 - [Refunds](Refunds)
