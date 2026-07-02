@@ -36,3 +36,11 @@ We learned that you need to mark your order as "shipped" to continue with the or
 
 You mark a Billie order as shipped as you would with every other order in OXID. Open the order and switch to the main tab. 
 Enter the tracking code, save it and then click the "Ship now" button.
+
+### API Methods
+With this payment method you can choose which Mollie API you want to use:
+
+- [Payment API](https://docs.mollie.com/payments/overview)
+- [Order API](https://docs.mollie.com/orders/overview) only till version 1.x.x available
+
+For more information about the APIs just click the links above.
