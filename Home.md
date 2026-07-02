@@ -29,6 +29,7 @@ Here we will guide you through the need to knows about the plugin for OXID 6.
 - [Klarna Pay Later](Klarna-Pay-Later)
 - [Klarna Slice it](Klarna-Slice-It)
 - [MyBank](MyBank)
+- [Pay with Klarna](Pay-with-Klarna)
 - [PayPal](PayPal)
 - [paysafecard](paysafecard)
 - [Przelewy24](Przelewy24)
