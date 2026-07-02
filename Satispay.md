@@ -14,6 +14,6 @@ Satispay is only available for the Euro currency (ISO CODE EUR).
 With this payment method you can choose which Mollie API you want to use:
 
 - [Payment API](https://docs.mollie.com/payments/overview)
-- [Order API](https://docs.mollie.com/orders/overview)
+- [Order API](https://docs.mollie.com/orders/overview) only till version 1.x.x available
 
 For more information about the APIs just click the links above.
