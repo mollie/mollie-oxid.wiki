@@ -24,7 +24,7 @@ Mollie Plugin
 - [EPS](EPS)
 - [Giftcard](Giftcard)
 - [Giropay](Giropay)
-- [iDeal | Wero](iDEAL)
+- [iDeal | Wero](iDEAL-%7C-Wero)
 - [in3](in3)
 - [KBC/CBC Payment](KBC-CBC)
 - [Klarna Pay Later](Klarna-Pay-Later)
