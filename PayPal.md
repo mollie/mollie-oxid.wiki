@@ -9,6 +9,8 @@ So you can set anything you would also configure for other payments.
 
 So start with PayPal by activating the payment method in OXID.
 
+For Version 2.1.0 or higher you can activate the checkbox "Show as express button" to show PayPal also as PayPal Express Checkout in the shop.
+
 ### API Methods
 With this payment method you can choose which Mollie API you want to use:
 
