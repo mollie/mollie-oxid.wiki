@@ -3,8 +3,12 @@ You'll find these configurations in the "Settings"-Tab of the Mollie-Plugin.
 
 
 - [Basic Configuration](#Basic-Configuration)
+- [Refunds](#Refunds)
 - [Status Mapping](#Status-Mapping)
 - [Cronjobs](#Cronjobs)
+- [Express buttons (Apple Pay, Google Pay, PayPal)](#Express-buttons-Apple-Pay-Google-Pay-PayPal)
+- [PayPal](#PayPal)
+- [Wero](#Wero)
 - [Alternative payment logos](#Alternative-payment-logos)
 
 
@@ -41,7 +45,7 @@ Here you can assign the desired OXID order folders to the "Pending", "Processing
 | Cancelled | Set the order status for cancelled orders |
 
 
-### ApplePay
+### ApplePay (only up to version 2.0.7; replaced by Express buttons)
 
 Here you have the option to select where the Apple Pay button should be displayed.
 - Shopping cart
@@ -82,6 +86,45 @@ When calling the cronjob via URL you have to configure a secure key of your own 
 You have to add this secure key as the GET parameter "secureKey" to the URL call like this:  
 _https://YOUR-SHOP-URL-HERE/modules/mollie/molliepayment/cron.php?secureKey=YOUR-SECURE-KEY_  
 This prevents unauthorized execution of the cronjob script by others.
+
+
+### Express buttons (Apple Pay, Google Pay, PayPal)
+Available from version 2.1.0
+
+You can activate the "Mollie Express Components" by enabling the following settings:
+
+* Show express buttons on basket page
+* Show express buttons in mini basket
+* Show express buttons on checkout login page (purchase without registration)
+* Show express buttons on product details page
+
+The Setting "Show hint text about terms and conditions and right of withdrawal below the express buttons" is used to show a notice containing links to the "oxagb" and "oxrightofwithdrawal" CMS pages. This may be important for legal reasons, as express payment methods bypass the order summary page—the point where users typically confirm their agreement to the terms and conditions.
+The notice is displayed below the buttons.
+
+You can enable Apple Pay, Google Pay and PayPal Express individually by using the "Show as express button" checkbox within the payment method settings in OXID.
+
+The "Mollie Express Components" are only available in Mollie's live mode (not in test mode).
+
+### PayPal
+
+Here you can activate the "PayPal Vault feature".
+
+If activated, the customer can link their PayPal Vault to the shop and pay directly without logging into PayPal in the future.
+
+The PayPal Vault feature is only available in Mollie's live mode (not in test mode). For technical reasons, the feature only works for logged-in, registered customers (no guest checkout).
+
+### Wero
+
+Here you can set the "Wait time for the final payment status on return (milliseconds)".
+
+Wero often reports a declined payment to Mollie only shortly after the customer was redirected back to the shop. 
+As long as the status is not final yet, the module requests it again until this wait time has passed. 
+If the payment is declined within this time, the customer is sent back to the payment selection instead of the order confirmation. 
+
+2000 = default
+
+0 = disabled
+
 
 ### Alternative payment logos
 Here you can upload your own logos for the individual payment methods. These will then be displayed in the checkout instead of the standard logos.
