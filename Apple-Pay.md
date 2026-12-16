@@ -36,6 +36,8 @@ So start with Apple Pay by activating the payment method in OXID.
 > The Mollie plugin will make sure to automatically hide the payment method on the payment selection page, 
 if Apple Pay is not available for the customer.
 
+For **Version 2.1.0 or higher** you have to activate the checkbox "Show as express button" to allow Apple Pay to be displayed in the shop.
+
 ### API Methods
 With this payment method you can choose which Mollie API you want to use:
 
